@@ -1,0 +1,8 @@
+:root {
+  --breakpoint-xs: 320px;  /* маленькие телефоны */
+  --breakpoint-sm: 375px;  /* телефоны */
+  --breakpoint-md: 768px;  /* планшеты */
+  --breakpoint-lg: 1024px; /* ноутбуки */
+  --breakpoint-xl: 1440px; /* десктопы */
+  --breakpoint-xxl: 1920px; /* очень большие экраны */
+}
